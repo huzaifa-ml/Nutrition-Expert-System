@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Nutrition Expert System apple">
+  <defs>
+    <linearGradient id="gold" x1="22" y1="20" x2="156" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE398"/>
+      <stop offset=".34" stop-color="#F4C45C"/>
+      <stop offset=".72" stop-color="#D99A31"/>
+      <stop offset="1" stop-color="#F4C45C"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="83" y1="8" x2="145" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE7A2"/>
+      <stop offset="1" stop-color="#D99A31"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#leaf)" d="M83 28C76 10 60 3 40 5c3 21 15 35 38 39z"/>
+  <path fill="url(#leaf)" d="M88 35c12-24 32-33 59-31-3 27-20 45-53 49z"/>
+  <path fill="#B77C24" d="M83 42c1-13 0-22-4-31l7-3c5 12 6 23 4 36z"/>
+  <path fill="url(#gold)" d="M88 57c-15-10-34-12-52-4C14 63 7 82 9 108c2 35 27 63 53 63 13 0 19-8 28-8s17 8 30 8c27 0 51-31 52-66 1-26-8-44-28-53-19-8-40-4-56 5z"/>
+  <path fill="#151414" d="M104 60c-17 17-27 35-29 56-2 18 3 35 12 52l9 1c-10-19-14-36-12-53 2-19 11-35 27-51z"/>
+  <path fill="#FFF0BC" opacity=".22" d="M25 87c4-15 14-25 29-29 10-3 20-1 29 4-16 1-28 8-36 22-7 12-8 27-7 42-12-8-19-22-15-39z"/>
+</svg>
